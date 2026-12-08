@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
-import inspection from "@/assets/site-inspection.jpeg.asset.json";
+import supervisionInterior from "@/assets/supervision-interior.jpeg.asset.json";
 import land from "@/assets/land-estate.jpg";
 import poolVilla from "@/assets/property-pool.jpg";
 
@@ -54,7 +54,7 @@ const services = [
       "Budget and milestone tracking",
       "Snag list and handover management",
     ],
-    image: inspection.url,
+    image: supervisionInterior.url,
   },
 ];
 

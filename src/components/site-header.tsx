@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
+import logo from "@/assets/logo.jpeg.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -16,12 +17,15 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/60 bg-background/90 backdrop-blur-md">
       <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-6 py-3 md:flex md:justify-between">
-        <Link to="/" className="flex min-w-0 flex-col" onClick={() => setOpen(false)}>
-          <span className="font-display text-xl uppercase leading-none tracking-tight text-brand-blue">
-            Jaykinga
-          </span>
-          <span className="text-[10px] uppercase leading-none tracking-[0.2em] text-brand-gold">
-            Vision Realty
+        <Link to="/" className="flex min-w-0 items-center gap-3" onClick={() => setOpen(false)}>
+          <img src={logo.url} alt="Jaykinga Vision Realty logo" className="h-11 w-14 shrink-0 object-contain" />
+          <span className="flex min-w-0 flex-col">
+            <span className="font-display text-xl uppercase leading-none tracking-tight text-brand-blue">
+              Jaykinga
+            </span>
+            <span className="text-[10px] uppercase leading-none tracking-[0.2em] text-brand-gold">
+              Vision Realty
+            </span>
           </span>
         </Link>
 

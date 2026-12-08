@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import logo from "@/assets/logo.jpeg.asset.json";
-import inspection from "@/assets/site-inspection.jpeg.asset.json";
+import supervisionCrew from "@/assets/supervision-crew.jpeg.asset.json";
+import supervisionHandover from "@/assets/supervision-handover.jpeg.asset.json";
+import supervisionInterior from "@/assets/supervision-interior.jpeg.asset.json";
+import supervisionProgress from "@/assets/supervision-progress.jpeg.asset.json";
 
 const title = "About | Jaykinga Vision Realty";
 const description =
@@ -54,17 +56,17 @@ function AboutPage() {
 
       <section className="px-6 pb-20">
         <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-2 md:items-center">
-          <div className="rounded-sm border border-border bg-card p-6 shadow-card">
+          <figure className="space-y-3">
             <img
-              src={logo.url}
-              alt="Jaykinga Vision Realty — official brand mark"
+              src={supervisionHandover.url}
+              alt="Jaykinga Vision Realty consultant reviewing a completed residential property in Lagos"
               loading="lazy"
-              className="w-full rounded-sm object-cover"
+              className="aspect-[4/5] w-full rounded-sm object-cover"
             />
-            <p className="mt-4 text-center text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-              Client Focused · Results Driven · BN: 3504356
-            </p>
-          </div>
+            <figcaption className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+              On-site project review · Lagos
+            </figcaption>
+          </figure>
           <div className="space-y-8">
             {principles.map((p, i) => (
               <div key={p.name} className="flex gap-5 border-b border-border pb-6">
@@ -87,12 +89,26 @@ function AboutPage() {
 
       <section className="px-6 pb-20">
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-[1.2fr_1fr] md:items-center">
-          <img
-            src={inspection.url}
-            alt="Jaykinga Vision Realty consultants reviewing plans on a construction site"
-            loading="lazy"
-            className="aspect-[4/5] w-full rounded-sm object-cover md:aspect-[4/3]"
-          />
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-3">
+            <img
+              src={supervisionCrew.url}
+              alt="Construction crew working on a Jaykinga Vision Realty project"
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-sm object-cover md:aspect-[4/5]"
+            />
+            <img
+              src={supervisionProgress.url}
+              alt="Jaykinga Vision Realty consultant reviewing an active building site"
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-sm object-cover md:aspect-[4/5]"
+            />
+            <img
+              src={supervisionInterior.url}
+              alt="Consultants inspecting the interior progress of a residential build"
+              loading="lazy"
+              className="col-span-2 aspect-[4/3] w-full rounded-sm object-cover md:col-span-1 md:aspect-[4/5]"
+            />
+          </div>
           <div className="space-y-4 md:pl-6">
             <h2 className="text-3xl leading-tight text-foreground">
               We stand on the site until the keys change hands.

@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Search } from "lucide-react";
 import heroVilla from "@/assets/hero-villa.jpg";
-import inspection from "@/assets/site-inspection.jpeg.asset.json";
+import supervisionHandover from "@/assets/supervision-handover.jpeg.asset.json";
 import kitchen from "@/assets/kitchen-island.jpeg.asset.json";
 import banner from "@/assets/listing-banner.jpeg.asset.json";
 import { properties } from "@/data/properties";
@@ -176,8 +176,8 @@ function Index() {
               handled in-house by the same team.
             </p>
             <img
-              src={inspection.url}
-              alt="Jaykinga Vision Realty team inspecting a construction site in Lagos"
+              src={supervisionHandover.url}
+              alt="Jaykinga Vision Realty consultant reviewing a completed residential property in Lagos"
               loading="lazy"
               className="mt-4 aspect-[4/5] w-full rounded-sm object-cover"
             />
